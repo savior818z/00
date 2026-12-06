@@ -1,0 +1,13 @@
+{
+  "records": 37232,
+  "value_groups": 14013,
+  "memberships": 310880,
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "source_sha256": "3f7b03ee100c9696aee7169d0f006e196bae8cf10e77475db3f4debdbd5754c5",
+  "anchor_matches": 876,
+  "anchor_depth5_matches": 12,
+  "source_hash_verified": true,
+  "query_scan_verified": true,
+  "database_bytes": 7172096
+}

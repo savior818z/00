@@ -1,0 +1,13 @@
+{
+  "records": 37232,
+  "blocks": 117,
+  "source_bytes": 35188182,
+  "database_bytes": 5029888,
+  "nested_field_paths": 284,
+  "schemas": 347,
+  "posting_groups": 297,
+  "posting_memberships": 305469,
+  "roundtrip_sha256": "3f7b03ee100c9696aee7169d0f006e196bae8cf10e77475db3f4debdbd5754c5",
+  "integrity": "ok",
+  "foreign_key_violations": 0
+}
